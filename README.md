@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-- 🎓 2nd-year **B.Tech AI & Data Science** student, Coimbatore, Tamil Nadu
+- 🎓 3rd-year **B.Tech AI & Data Science** student, Coimbatore, Tamil Nadu
 - 🛠️ Founder of **AriyomTech** — building hardware + software projects that span robotics, IoT, mobile apps, and games
 - 🤖 Currently building a **quadruped spider robot** (ESP32 + 8 servos) with a custom 3D simulator
 - 🧠 Working on a **Smart Campus Digital Twin (IoT)** for MSME Idea Hackathon 6.0
